@@ -33,7 +33,7 @@ Le sélecteur **Graphics** du jeu permet aussi de changer de mode. Le changement
 ## Optimisations du mode `eco`
 
 - détection plus large des PC modestes : moins de 8 cœurs ou 4 Go de mémoire détectés ;
-- résolution de rendu limitée à environ 600 000 pixels ;
+- résolution de rendu limitée à environ 1 500 000 pixels pour une image plus nette ;
 - cadence de rendu plafonnée à 24 images/seconde ;
 - distance de caméra réduite à 420 m ;
 - moins de tronçons de décor chargé autour du train ;
