@@ -19,7 +19,7 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           for file in assets/*.js; do
-            node --check "$file"
+            node --input-type=module --check < "$file"
           done
       - name: Validate JSON resources
         run: |

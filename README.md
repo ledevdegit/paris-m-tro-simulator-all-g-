@@ -33,10 +33,11 @@ Le sélecteur **Graphics** du jeu permet aussi de changer de mode. Le changement
 ## Optimisations du mode `eco`
 
 - détection plus large des PC modestes : moins de 8 cœurs ou 4 Go de mémoire détectés ;
-- résolution de rendu limitée à environ 1 500 000 pixels pour une image plus nette ;
-- cadence de rendu plafonnée à 24 images/seconde ;
-- distance de caméra réduite à 420 m ;
-- moins de tronçons de décor chargé autour du train ;
+- résolution native limitée à 1× le pixel ratio de l’écran, avec ajustement automatique si le PC est trop lent (plancher 0,5×) ;
+- cadence de rendu plafonnée à 24 images/seconde, y compris pendant la conduite ;
+- HUD et paramètres audio limités à cette cadence en mode éco ;
+- distance de caméra réduite à 300 m ;
+- trois tronçons de décor chargés autour du train au lieu de cinq ;
 - ombres, post-traitements et antialiasing désactivés ;
 - ville 3D et modèles décoratifs Museum/Nursery non chargés ;
 - textures normal et roughness remplacées par des textures uniformes de 1×1 pixel.
